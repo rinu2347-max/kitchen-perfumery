@@ -1,4 +1,4 @@
-# Blue Hour: kitchen perfumery entry
+# Blue Hour: original kitchen perfumery entry, 30 g batch
 import os
 
 ENTRY = open(os.path.join(os.path.dirname(__file__), "entry.txt"), encoding="utf-8").read()
